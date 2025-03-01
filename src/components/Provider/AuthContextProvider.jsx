@@ -22,7 +22,35 @@ const AuthContextProvider = ({children}) => {
         return signOut(auth);
     }
 
-    return <AuthContext.Provider value={{ user, createUser, logInUser, logOutUser, loading }}>{children}</AuthContext.Provider>;
+    useEffect(()=>{
+        const unSubscribe = onAuthStateChanged(auth, currentUser=>{
+            console.log('user has logged')
+            setUser(currentUser);
+            setLoading(false);
+        })
+        return ()=>{
+            console.log('user logOut')
+            unSubscribe();
+        }
+    },[])
+    const share = {
+        user,
+        createUser,
+        logInUser,
+        logOutUser,
+        loading
+    }
+    return (
+        <div>
+            <AuthContext.Provider value={share}>
+                {children}
+            </AuthContext.Provider>
+        </div>
+    );
 };
 
 export default AuthContextProvider;
+
+AuthContextProvider.propTypes = {
+    children:PropTypes.node,
+}
