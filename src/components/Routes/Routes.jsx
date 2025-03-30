@@ -20,8 +20,26 @@ const router = createBrowserRouter ([
             {
                 path:'/News/:id',
                 element:<PrivateRoute><NewsDetails></NewsDetails></PrivateRoute>
+            },
+            {
+                path:'About',
+                element:<About></About>
+            },
+            {
+                path:'Career',
+                element:<Career></Career>
+            },
+            {
+                path:'Login',
+                element:<Login></Login>
+            },
+            {
+                path:'Register',
+                element:<Register></Register>
+            }
         ]
     }
+   
 ])
 
 export default router
