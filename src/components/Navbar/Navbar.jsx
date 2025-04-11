@@ -33,6 +33,25 @@ const Navbar = () => {
       {navLink}
     </ul>
   </div>
+
+  <div className="navbar-end">
+  <div className="dropdown dropdown-end">
+      <div tabIndex={0} role="button" className="btn btn-ghost btn-circle avatar">
+        <div className="w-10 rounded-full">
+          <img alt="Tailwind CSS Navbar component" src={DefaultImg}/>
+          {/* <p>{user.email}</p> */}
+        </div>
+      </div>
+      </div>
+      <div>
+        {
+          user ? <>
+          <button onClick={logOut} className="btn bg-[#403F3F] border-0 text-white rounded-none">LogOut</button>
+          </>:
+          <Link to='/Login'><button className="btn bg-[#403F3F] border-0 text-white rounded-none">LogIn</button></Link>
+        }
+      </div>
+  </div>
 </div>
   );
 };
