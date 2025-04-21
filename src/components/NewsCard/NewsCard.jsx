@@ -60,7 +60,27 @@ const NewsCard = ({ news, home, sideBar }) => {
                 </svg>
               </button>
              </div>
+              <div className="flex space-x-4">
+            <img
+              alt=""
+              src={author.img}
+              className="object-cover w-12 h-12 rounded-full shadow bg-gray-500 dark:bg-gray-500"
+            />
+            <div className="flex flex-col space-y-1">
+              <a
+                rel="noopener noreferrer"
+                href="#"
+                className="text-sm font-semibold"
+              >
+                Leroy Jenkins
+              </a>
+              <span className="text-xs text-gray-400 dark:text-gray-600">
+                4 hours ago
+              </span>
             </div>
+          </div>
+            </div>
+            <div className="flex space-x-2 text-sm text-gray-400 dark:text-gray-600"></div>
           </div>
         </div>
       </div>
