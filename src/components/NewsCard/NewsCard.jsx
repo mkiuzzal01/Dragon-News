@@ -82,6 +82,25 @@ const NewsCard = ({ news, home, sideBar }) => {
             </div>
             <div className="flex space-x-2 text-sm text-gray-400 dark:text-gray-600"></div>
           </div>
+         
+          <div>
+          <h2 className="mb-1 text-xl font-semibold">{title}</h2>
+            <img
+              src={news.image_url}
+              alt=""
+              className="object-cover w-full mb-4 h-60 sm:h-96 bg-gray-500 dark:bg-gray-500"
+            />
+            <p className="text-sm text-gray-400 dark:text-gray-600">
+              {
+                details.length>200?
+                <>
+                <p>{details.slice(0,200)}
+                <Link to={`/News/${_id}`} className='text-blue-500 font-semibold'> Read More...</Link>
+                </p>
+                </>:
+                <>
+                <p>{details}</p>
+          </div>
         </div>
       </div>
     </div>
