@@ -100,11 +100,24 @@ const NewsCard = ({ news, home, sideBar }) => {
                 </>:
                 <>
                 <p>{details}</p>
+                </>
+              }
+              </p>
+            <div className="flex justify-between border-t-2 mt-2">
+                <p className="flex items-center space-x-2"><span className="flex text-yellow-500"><FaStar /> <FaStar /> <FaStar /></span> <span>{news.rating.number}</span></p>
+                <p className="flex items-center space-x-2"><FaRegEye /><span>{news.total_view}</span></p>
+            </div>
           </div>
         </div>
       </div>
     </div>
   );
+};
+
+NewsCard.propTypes = {
+  news: PropTypes.object,
+  home:PropTypes.bool,
+  sideBar:PropTypes.bool
 };
 
 export default NewsCard;
