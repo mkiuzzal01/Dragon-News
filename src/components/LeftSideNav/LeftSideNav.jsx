@@ -14,8 +14,21 @@ const LeftSideNav = () => {
         .then(data=> setCatagories(data))
     },[])
 
-
-    return <div></div>;
+    
+    return (
+        <div className="">
+           <h1 className="text-2xl font-semibold mb-3">All Category</h1>
+           <div className="space-y-4">
+                {
+                    catagories.map(catagory => <NavLink 
+                    to={`/Catagory/${catagory.id}`}
+                    className='block font-semibold'
+                    key={catagories.id}>
+                    {catagory.name}</NavLink>)
+                }
+            </div> 
+        </div>
+    );
 };
 
 export default LeftSideNav;
