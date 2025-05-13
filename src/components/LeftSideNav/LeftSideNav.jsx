@@ -27,6 +27,11 @@ const LeftSideNav = () => {
                     {catagory.name}</NavLink>)
                 }
             </div> 
+            <div className="mt-4">
+                {
+                    news.splice(0,3).map((news,sideBar)=> <NewsCard key={news.id} sideBar={sideBar} news={news}></NewsCard>)
+                }
+            </div>
         </div>
     );
 };
