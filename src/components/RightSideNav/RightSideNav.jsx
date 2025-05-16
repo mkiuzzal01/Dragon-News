@@ -30,6 +30,35 @@ const RightSideNav = () => {
           </p>
         </div>
       </div>
+
+      <div className="mb-4">
+        <h1 className="text-2xl font-semibold mb-4">Find Us On</h1>
+        <div className="border-2 rounded-lg">
+          <div>
+            <p className="flex items-center space-x-3 p-2">
+              <span></span>
+              <CiFacebook />
+              <span>Login with Facebook</span>
+            </p>
+          </div>
+          <div>
+            <p className="flex items-center space-x-3 border-y-2 p-2">
+              <span>
+                <CiTwitter />
+              </span>
+              <span>Login with Twitter</span>
+            </p>
+          </div>
+          <div>
+            <p className="flex items-center space-x-3 p-2">
+              <span>
+                <FaInstagram />
+              </span>
+              <span>Login with Instagram</span>
+            </p>
+          </div>
+        </div>
+      </div>
     </div>
   );
 };
