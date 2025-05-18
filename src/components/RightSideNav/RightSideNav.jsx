@@ -59,6 +59,19 @@ const RightSideNav = () => {
           </div>
         </div>
       </div>
+    {/* Q-Zone */}
+      <div className="bg-gray-100 mb-4">
+        <h1 className="ext-2xl font-semibold p-4">Q-Zone</h1>
+        <div>
+            <img src={img_1} alt="" />
+        </div>
+        <div>
+            <img src={img_2} alt="" />
+        </div>
+        <div>
+            <img src={img_3} alt="" />
+        </div>
+      </div>
     </div>
   );
 };
