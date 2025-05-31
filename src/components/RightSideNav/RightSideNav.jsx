@@ -72,6 +72,13 @@ const RightSideNav = () => {
             <img src={img_3} alt="" />
         </div>
       </div>
+
+      {/* banner */}
+      <div style={{ backgroundImage: `url(${banner})` }} className="text-white text-center p-8 space-y-4">
+        <p className="text-3xl font-semibold">Create an <br /> Amazing <br /> Newspaper</p>
+        <p>Discover thousands of options, easy to customize layouts, one-click to import demo and much more.</p>
+        <button className="btn btn-secondary rounded-none">Lear more</button>
+      </div>
     </div>
   );
 };
