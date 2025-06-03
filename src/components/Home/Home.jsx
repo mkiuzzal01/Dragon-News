@@ -16,8 +16,16 @@ const Home = () => {
       .then((data) => setNews(data));
   }, []);
 
-
-  return <div></div>;
+  return (
+    <body>
+      <header>
+        <Header></Header>
+        <nav>
+          <Navbar></Navbar>
+        </nav>
+      </header>
+    </body>
+  );
 };
 
 export default Home;
