@@ -24,6 +24,21 @@ const Home = () => {
           <Navbar></Navbar>
         </nav>
       </header>
+      <main className="grid grid-cols-1 gap-6 md:grid-cols-4">
+        <newContext.Provider value={news}>
+          <section className="">
+            <LeftSideNav></LeftSideNav>
+          </section>
+          <section className="md:col-span-2">
+            {news.map((news, home) => (
+              <NewsCard key={news.id} home={home} news={news}></NewsCard>
+            ))}
+          </section>
+          <section className="">
+            <RightSideNav></RightSideNav>
+          </section>
+        </newContext.Provider>
+      </main>
     </body>
   );
 };
