@@ -57,7 +57,35 @@ const Register = () => {
               required
             />
           </div>
+          <div className="space-y-1 text-sm">
+            <label htmlFor="password" className="block font-semibold">
+              Password
+            </label>
+            <input
+              type="password"
+              name="password"
+              id="password"
+              placeholder="Password"
+              className="w-full px-4 py-3 rounded-md border-gray-700 dark:border-gray-300 bg-[#F3F3F3] text-gray-100 dark:text-gray-800 focus:border-violet-400 focus:dark:border-violet-600"
+              required
+            />
+            <div className="flex items-center">
+              <label className="label cursor-pointer">
+                <input name="accept" type="checkbox" className="checkbox" />
+                <span className="label-text mx-2">Trams and Condition</span>
+              </label>
+            </div>
+          </div>
+          <button className="block w-full p-3 text-center rounded-sm text-gray-900 dark:text-gray-50 bg-[#403F3F]">
+            Register
+          </button>
         </form>
+        <p className="font-semibold text-center">
+          Don have an account?
+          <Link to="/Login" className="link text-red-500">
+            LogIn
+          </Link>
+        </p>
       </div>
     </div>
   );
