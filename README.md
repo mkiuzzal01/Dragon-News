@@ -11,3 +11,6 @@ A responsive news portal built with React, Vite, Tailwind CSS, DaisyUI, Moment.j
 ## Tech Stack
 - React 18, Vite, React Router v6, Firebase Auth v10
 - Tailwind CSS, DaisyUI, Moment.js, React Fast Marquee, React Icons
+
+## Environment Variables
+Configure `VITE_APIKEY`, `VITE_AUTHDOMAIN`, `VITE_PROJECTID`, `VITE_STORAGEBUCKET`, `VITE_MESSAGINGSENDERID`, and `VITE_APPID` in `.env.local`.
