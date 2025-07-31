@@ -14,3 +14,9 @@ A responsive news portal built with React, Vite, Tailwind CSS, DaisyUI, Moment.j
 
 ## Environment Variables
 Configure `VITE_APIKEY`, `VITE_AUTHDOMAIN`, `VITE_PROJECTID`, `VITE_STORAGEBUCKET`, `VITE_MESSAGINGSENDERID`, and `VITE_APPID` in `.env.local`.
+
+## Run Locally
+```bash
+npm install
+npm run dev
+```
